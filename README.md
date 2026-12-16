@@ -13,7 +13,7 @@ I am a detail-oriented IT and systems professional with experience in IT support
 - **Course 1 — Foundations of Cybersecurity:** Completed.
   - [View Coursera certificate](https://coursera.org/share/584f8d0c98e41880c2213cd284639f96)
 - **Course 2 — Play It Safe: Manage Security Risks:** Completed.
-  - Course 2 certificate link: to be added when available.
+  - [View Course 2 certificate](https://coursera.org/share/5cb5f03d65d71fb2d3fbe30baeb831b5)
 - **Next:** Course 3 — Connect and Protect: Networks and Network Security (as shown in the Coursera course sequence).
 
 ## Featured Project: Botium Toys Security Audit
