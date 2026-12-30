@@ -19,14 +19,22 @@ I am a detail-oriented IT and systems professional with experience in IT support
 ## Featured Projects and Practical Labs
 
 ### Course 2: Botium Toys Security Audit
+
 A Coursera case study documenting audit scope, risks, controls, compliance checklist results, and proposed security recommendations.
 
 [Open Botium Toys Security Audit](Course-2-Play-It-Safe-Manage-Security-Risks/Botium-Toys-Security-Audit/README.md)
 
 ### Course 4: Manage Files with Linux Commands
+
 A Google Skills practical lab covering Bash navigation and file/directory operations, including `pwd`, `ls`, `mkdir`, `rmdir`, `cd`, and `mv`. The activity also introduces file removal, file creation, and editing with Nano.
 
-[Open Linux practical lab notes](Course-4-Tools-of-the-Trade-Linux-and-SQL/Linux/Manage-Files-with-Linux-Commands.md)
+[Open Linux file-management lab notes](Course-4-Tools-of-the-Trade-Linux-and-SQL/Linux/Manage-Files-with-Linux-Commands.md)
+
+### Course 4: Manage Authorization in Linux
+
+A completed Google Skills lab involving Linux file and directory permissions, hidden-file permissions, and applying least-privilege access with `chmod`.
+
+[Open Linux authorization lab notes](Course-4-Tools-of-the-Trade-Linux-and-SQL/Linux/Manage-Authorization.md)
 
 ## Skills and Knowledge Documented
 
@@ -52,6 +60,10 @@ A Google Skills practical lab covering Bash navigation and file/directory operat
 - Creating and removing directories
 - Moving and removing files
 - Creating and editing text files with Nano
+- Inspecting Linux file and directory permissions with `ls -la`
+- Changing user, group, and other permissions with `chmod`
+- Hidden-file permissions and directory execute/traverse access
+- Applying the principle of least privilege
 
 These are learning outcomes and foundational knowledge documented through coursework and practical labs. They should not be interpreted as proof of advanced proficiency or hands-on experience beyond the activities recorded.
 
@@ -72,7 +84,8 @@ Cybersecurity_Portfolio/
 │       └── recommendations.md
 └── Course-4-Tools-of-the-Trade-Linux-and-SQL/
     └── Linux/
-        └── Manage-Files-with-Linux-Commands.md
+        ├── Manage-Files-with-Linux-Commands.md
+        └── Manage-Authorization.md
 ```
 
 ## About This Portfolio
