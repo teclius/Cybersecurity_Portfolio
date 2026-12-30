@@ -26,7 +26,7 @@ A Coursera case study documenting audit scope, risks, controls, compliance check
 
 ### Course 4: Manage Files with Linux Commands
 
-A Google Skills practical lab covering Bash navigation and file/directory operations, including `pwd`, `ls`, `mkdir`, `rmdir`, `cd`, and `mv`. The activity also introduces file removal, file creation, and editing with Nano.
+A Google Skills practical lab covering Bash navigation and file/directory operations, including `pwd`, `ls`, `mkdir`, `rmdir`, `cd`, and `mv`, as well as file creation and editing with Nano.
 
 [Open Linux file-management lab notes](Course-4-Tools-of-the-Trade-Linux-and-SQL/Linux/Manage-Files-with-Linux-Commands.md)
 
@@ -35,6 +35,12 @@ A Google Skills practical lab covering Bash navigation and file/directory operat
 A completed Google Skills lab involving Linux file and directory permissions, hidden-file permissions, and applying least-privilege access with `chmod`.
 
 [Open Linux authorization lab notes](Course-4-Tools-of-the-Trade-Linux-and-SQL/Linux/Manage-Authorization.md)
+
+### Course 4: Add and Manage Users with Linux Commands
+
+A completed Google Skills lab covering user creation, primary and supplementary group assignment, file ownership changes, and account/group deletion.
+
+[Open Linux user-management lab notes](Course-4-Tools-of-the-Trade-Linux-and-SQL/Linux/Manage-Users-with-Linux-Commands.md)
 
 ## Skills and Knowledge Documented
 
@@ -64,6 +70,10 @@ A completed Google Skills lab involving Linux file and directory permissions, hi
 - Changing user, group, and other permissions with `chmod`
 - Hidden-file permissions and directory execute/traverse access
 - Applying the principle of least privilege
+- Creating and modifying Linux user accounts with `useradd` and `usermod`
+- Managing primary and supplementary groups
+- Changing file ownership with `chown`
+- Deleting user accounts and groups with `userdel` and `groupdel`
 
 These are learning outcomes and foundational knowledge documented through coursework and practical labs. They should not be interpreted as proof of advanced proficiency or hands-on experience beyond the activities recorded.
 
@@ -85,7 +95,10 @@ Cybersecurity_Portfolio/
 └── Course-4-Tools-of-the-Trade-Linux-and-SQL/
     └── Linux/
         ├── Manage-Files-with-Linux-Commands.md
-        └── Manage-Authorization.md
+        ├── Manage-Authorization.md
+        ├── Manage-Users-with-Linux-Commands.md
+        └── evidence/
+            └── README.md
 ```
 
 ## About This Portfolio
