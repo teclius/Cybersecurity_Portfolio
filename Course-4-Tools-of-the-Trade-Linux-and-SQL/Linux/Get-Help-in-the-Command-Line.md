@@ -121,6 +121,10 @@ Knowing how to identify the right command is especially important when handling 
 - The supplied activity overview indicates **4/4**.
 - The terminal transcript directly shows the `whatis`, `man`, and `apropos` commands used during the activity.
 - The Task 4 quoted `apropos` search returned no results. The corrected unquoted search syntax is documented above so the command can be reproduced.
-- A Google Skills completion screenshot should be added to `evidence/get-help-command-line-completed.webp` when supplied.
+### Completion screenshot
+
+![Google Skills screenshot showing Get Help in the Command Line at 4/4 completion](evidence/get-help-command-line-completed.webp)
+
+[Open the full-size completion screenshot](evidence/get-help-command-line-completed.webp).
 
 This is an introductory training lab and documents command-line help skills practised in a lab environment.
