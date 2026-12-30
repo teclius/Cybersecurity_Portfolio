@@ -5,16 +5,16 @@
 
 ## Learning Summary
 
-Course 1 covered foundational cybersecurity concepts, the evolution of cybersecurity, protection against threats, risks and vulnerabilities, and an introduction to cybersecurity tools and programming languages.
+Course 1 introduced foundational cybersecurity concepts, the evolution of cybersecurity, and ways to protect against threats, risks, and vulnerabilities. It also introduced cybersecurity tools and programming languages.
 
-## Skills and Knowledge
+## Skills and Knowledge Documented
 
 - Cybersecurity fundamentals
-- Threat, risk and vulnerability awareness
+- Threat, risk, and vulnerability awareness
 - Introductory understanding of SIEM monitoring and security alerts
 - Security policies and access-control concepts
 - Multi-factor authentication (2FA) concepts
-- Data confidentiality
+- Data confidentiality and the importance of protecting sensitive information
 
 ## Professional Statement
 
@@ -22,6 +22,6 @@ I am a detail-oriented IT and systems professional with experience in IT support
 
 ## Certificate
 
-[View Google/Coursera course certificate](https://coursera.org/share/584f8d0c98e41880c2213cd284639f96)
+[View Course 1 certificate](https://coursera.org/share/584f8d0c98e41880c2213cd284639f96)
 
 *This summary records foundational learning. It does not claim advanced proficiency or hands-on configuration of every technology mentioned.*

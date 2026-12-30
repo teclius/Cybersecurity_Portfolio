@@ -16,44 +16,17 @@ I am a detail-oriented IT and systems professional with experience in IT support
   - [View Coursera certificate](https://coursera.org/share/5cb5f03d65d71fb2d3fbe30baeb831b5)
 - **Course 4 — Tools of the Trade: Linux and SQL:** Currently studying.
 
-### Current Learning Focus: Linux and SQL
+## Featured Projects and Practical Labs
 
-This course is the current learning focus. Course notes, commands, SQL queries, practical exercises, and reflections will be added as they are completed and reviewed. No uncompleted exercises or unverified technical skills are presented as completed work.
+### Course 2: Botium Toys Security Audit
+A Coursera case study documenting audit scope, risks, controls, compliance checklist results, and proposed security recommendations.
 
-## Featured Project: Botium Toys Security Audit
+[Open Botium Toys Security Audit](Course-2-Play-It-Safe-Manage-Security-Risks/Botium-Toys-Security-Audit/README.md)
 
-**Course:** Play It Safe: Manage Security Risks  
-**Activity:** Conduct a Security Audit  
-**Project type:** Coursera case study
+### Course 4: Manage Files with Linux Commands
+A Google Skills practical lab covering Bash navigation and file/directory operations, including `pwd`, `ls`, `mkdir`, `rmdir`, `cd`, and `mv`. The activity also introduces file removal, file creation, and editing with Nano.
 
-This project documents the Botium Toys case study using the course-provided scope, goals and risk assessment report, controls reference, and completed controls and compliance checklist.
-
-The audit covers the organisation's assets, security controls, risk exposure, and selected compliance practices. The course report assigns an overall risk score of **8/10 (fairly high)**.
-
-### Key issues identified in the case materials
-
-- Inadequate asset management and classification.
-- Broad employee access to internally stored data, potentially including customer PII/SPII and cardholder data.
-- No encryption for the identified customer credit-card information.
-- Least privilege and separation of duties not implemented.
-- No intrusion detection system (IDS).
-- No disaster recovery plan or backups of critical data.
-- Weak password requirements and no central password management system.
-- No regular maintenance schedule or clearly defined intervention methods for legacy systems.
-
-### Recommendations prepared
-
-1. Implement least privilege and separation of duties.
-2. Encrypt customer cardholder information and other sensitive data.
-3. Establish and document disaster recovery procedures.
-4. Create regular backups of critical business data and test recovery.
-5. Install an intrusion detection system (IDS).
-6. Strengthen password requirements and introduce centralised password management.
-7. Identify, classify, and maintain an inventory of company assets.
-8. Establish a documented maintenance schedule for legacy systems.
-9. Strengthen data protection practices to support PCI DSS, GDPR, and SOC-related requirements.
-
-[View the Botium Toys audit documentation](Course-2-Play-It-Safe-Manage-Security-Risks/Botium-Toys-Security-Audit/README.md)
+[Open Linux practical lab notes](Course-4-Tools-of-the-Trade-Linux-and-SQL/Linux/Manage-Files-with-Linux-Commands.md)
 
 ## Skills and Knowledge Documented
 
@@ -65,7 +38,7 @@ The audit covers the organisation's assets, security controls, risk exposure, an
 - Multi-factor authentication concepts
 - Data confidentiality
 
-### Course 2 — Play It Safe: Manage Security Risks (completed)
+### Course 2 — Play It Safe: Manage Security Risks
 - Security audit fundamentals
 - Risk identification and assessment
 - Security control assessment
@@ -73,7 +46,14 @@ The audit covers the organisation's assets, security controls, risk exposure, an
 - Compliance-awareness concepts (PCI DSS, GDPR, and SOC)
 - Security recommendations and documentation
 
-These are learning outcomes and foundational knowledge documented through coursework. They should not be interpreted as proof of professional proficiency or hands-on tool configuration.
+### Course 4 — Tools of the Trade: Linux and SQL
+- Linux Bash command-line fundamentals
+- Navigating the Linux file system
+- Creating and removing directories
+- Moving and removing files
+- Creating and editing text files with Nano
+
+These are learning outcomes and foundational knowledge documented through coursework and practical labs. They should not be interpreted as proof of advanced proficiency or hands-on experience beyond the activities recorded.
 
 ## Repository Structure
 
@@ -82,14 +62,17 @@ Cybersecurity_Portfolio/
 ├── README.md
 ├── Course-1-Foundations-of-Cybersecurity/
 │   └── skills-and-learning-summary.md
-└── Course-2-Play-It-Safe-Manage-Security-Risks/
-    └── Botium-Toys-Security-Audit/
-        ├── README.md
-        ├── audit-scope-and-goals.md
-        ├── risk-assessment.md
-        ├── controls-assessment.md
-        ├── compliance-assessment.md
-        └── recommendations.md
+├── Course-2-Play-It-Safe-Manage-Security-Risks/
+│   └── Botium-Toys-Security-Audit/
+│       ├── README.md
+│       ├── audit-scope-and-goals.md
+│       ├── risk-assessment.md
+│       ├── controls-assessment.md
+│       ├── compliance-assessment.md
+│       └── recommendations.md
+└── Course-4-Tools-of-the-Trade-Linux-and-SQL/
+    └── Linux/
+        └── Manage-Files-with-Linux-Commands.md
 ```
 
 ## About This Portfolio
