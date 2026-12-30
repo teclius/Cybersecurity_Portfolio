@@ -16,4 +16,8 @@ The image shows the activity title, **4/4** progress indicator, and the green co
 
 ## Get Help in the Command Line
 
-Upload the Google Skills completion screenshot as `get-help-command-line-completed.webp` once available. It should show the activity title and the completed **4/4** indicator.
+**Completed evidence uploaded**
+
+[View the Google Skills screenshot](get-help-command-line-completed.webp).
+
+The image shows the activity title, terminal manual-page output, the conclusion screen, and the **4/4** completion indicator.
