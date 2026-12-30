@@ -8,13 +8,17 @@ I am a detail-oriented IT and systems professional with experience in IT support
 
 ## Learning Progress
 
-**Google Cybersecurity Professional Certificate: 2 of 9 courses completed**
+**Current position: Course 4 of 9 — currently studying**
 
 - **Course 1 — Foundations of Cybersecurity:** Completed.
   - [View Coursera certificate](https://coursera.org/share/584f8d0c98e41880c2213cd284639f96)
 - **Course 2 — Play It Safe: Manage Security Risks:** Completed.
-  - [View Course 2 certificate](https://coursera.org/share/5cb5f03d65d71fb2d3fbe30baeb831b5)
-- **Next:** Course 3 — Connect and Protect: Networks and Network Security (as shown in the Coursera course sequence).
+  - [View Coursera certificate](https://coursera.org/share/5cb5f03d65d71fb2d3fbe30baeb831b5)
+- **Course 4 — Tools of the Trade: Linux and SQL:** Currently studying.
+
+### Current Learning Focus: Linux and SQL
+
+This course is the current learning focus. Course notes, commands, SQL queries, practical exercises, and reflections will be added as they are completed and reviewed. No uncompleted exercises or unverified technical skills are presented as completed work.
 
 ## Featured Project: Botium Toys Security Audit
 
