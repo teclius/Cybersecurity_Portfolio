@@ -1,5 +1,11 @@
 # Lab Evidence
 
-This folder contains screenshots supporting the practical labs documented in the parent Linux folder.
+This folder stores screenshots supporting the practical Linux labs documented in the parent directory.
 
-Upload the Google Skills completion screenshot for the **Manage authorization** activity here as `manage-authorization-completed.webp`.
+## Manage Authorization
+
+Upload the Google Skills completion screenshot as `manage-authorization-completed.webp`.
+
+## Add and Manage Users with Linux Commands
+
+Upload the Google Skills completion screenshot as `manage-users-linux-completed.webp`. The screenshot should show the activity title, **4/4** progress indicator, and the green completion check for deleting `researcher9`.
