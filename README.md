@@ -42,6 +42,12 @@ A completed Google Skills lab covering user creation, primary and supplementary 
 
 [Open Linux user-management lab notes](Course-4-Tools-of-the-Trade-Linux-and-SQL/Linux/Manage-Users-with-Linux-Commands.md)
 
+### Course 4: Get Help in the Command Line
+
+A Google Skills practical lab covering Linux manual pages and command discovery with `whatis`, `man`, and `apropos`, alongside exploration of common utilities such as `head`, `rm`, `rmdir`, `useradd`, and `groupadd`.
+
+[Open command-line help lab notes](Course-4-Tools-of-the-Trade-Linux-and-SQL/Linux/Get-Help-in-the-Command-Line.md)
+
 ## Skills and Knowledge Documented
 
 ### Course 1 — Foundations of Cybersecurity
@@ -74,6 +80,10 @@ A completed Google Skills lab covering user creation, primary and supplementary 
 - Managing primary and supplementary groups
 - Changing file ownership with `chown`
 - Deleting user accounts and groups with `userdel` and `groupdel`
+- Finding command documentation with `whatis`, `man`, and `apropos`
+- Reading command options and usage syntax from manual pages
+- Searching for commands by purpose
+- Using `head` to inspect the beginning of files and understanding `rm` versus `rmdir`
 
 These are learning outcomes and foundational knowledge documented through coursework and practical labs. They should not be interpreted as proof of advanced proficiency or hands-on experience beyond the activities recorded.
 
@@ -97,6 +107,7 @@ Cybersecurity_Portfolio/
         ├── Manage-Files-with-Linux-Commands.md
         ├── Manage-Authorization.md
         ├── Manage-Users-with-Linux-Commands.md
+        ├── Get-Help-in-the-Command-Line.md
         └── evidence/
             └── README.md
 ```
