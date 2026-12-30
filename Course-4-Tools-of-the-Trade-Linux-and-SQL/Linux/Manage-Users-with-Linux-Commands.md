@@ -76,9 +76,14 @@ This lab demonstrates the relationship between authentication (establishing whic
 
 ## Evidence and accuracy
 
-- The supplied terminal history shows the successful corrected commands for all four tasks.
-- The lab content supplied in the conversation shows the activity at **4/4**.
-- A completion screenshot should be uploaded to `evidence/manage-users-linux-completed.webp` and linked here once available.
+**Google Skills completion evidence — 4/4 tasks completed**
+
+![Google Skills screenshot showing the Add and manage users with Linux commands activity completed at 4/4](evidence/manage-users-linux-completed.webp)
+
+[Open the full-size completion screenshot](evidence/manage-users-linux-completed.webp).
+
+- The terminal history shows the corrected commands used across the four tasks.
+- The screenshot shows the activity title, **4/4** progress indicator, and the green completion confirmation for deleting `researcher9`.
 - The terminal history does not include a separate post-change `id researcher9`, `getent group`, or `ls -l` verification output; no such verification is claimed here.
 
 This is an introductory course lab in a training environment, not a production identity-management change.
