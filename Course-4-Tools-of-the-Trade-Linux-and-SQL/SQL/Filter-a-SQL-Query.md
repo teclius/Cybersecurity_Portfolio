@@ -161,6 +161,12 @@ These query results provide leads for follow-up, not proof of a security inciden
 - The supplied Google Skills activity overview shows **4/4** tasks complete.
 - The terminal transcript records all four task queries and their outputs.
 - The terminal transcript shows the Finance query returning 38 rows, Sales returning 33, the South-109 lookup returning `jlansky`, and the South-building filter returning 41 rows.
-- A Google Skills completion screenshot should be added to `evidence/filter-sql-query-completed.webp` when supplied.
+## Screenshot evidence
+
+![Google Skills Filter a SQL Query lab showing 4/4 completion](evidence/filter-sql-query-completed.webp)
+
+[Open the completion screenshot](evidence/filter-sql-query-completed.webp).
+
+The screenshot confirms the activity title, the **4/4** progress indicator, and the successful completion message for identifying the employee in South-109 and retrieving the South-building employee records.
 
 This is an introductory training lab using a sample organisation database, not a production employee or asset investigation.
