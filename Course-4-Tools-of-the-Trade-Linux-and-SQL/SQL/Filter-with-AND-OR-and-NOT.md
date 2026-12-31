@@ -150,4 +150,5 @@ The database used in this activity is a training dataset. These results document
 
 - The activity progress supplied for this lab shows **6/6** tasks complete.
 - The SQL output transcript records the queries and result counts above.
-- A Google Skills completion screenshot should be added to `evidence/filter-with-and-or-and-not-completed.webp` when supplied.
+- **Google Skills completion screenshot (externally hosted):** [Open the 6/6 completion screenshot on Google Drive](https://drive.google.com/file/d/1CoY9q-_y5TZRQmJ8Hgp448kD3PSX7bu5/view?usp=sharing).
+- The screenshot is linked from Google Drive and has **not** been copied into this GitHub repository.
