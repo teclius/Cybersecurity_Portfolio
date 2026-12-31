@@ -14,3 +14,8 @@ Both images are optimised crops from the screenshot supplied for this lab. The f
 ## Filter a SQL Query
 
 **Completion evidence uploaded:** [View Google Skills screenshot](filter-sql-query-completed.webp). The image shows the activity title, **4/4** completion indicator, and successful completion message. The SQL commands and query results are documented in [Filter a SQL Query](../Filter-a-SQL-Query.md).
+
+
+## Apply More Filters in SQL
+
+Upload the Google Skills completion screenshot as `apply-more-filters-in-sql-completed.webp`. It should show the activity title and **4/4** completion indicator. The lab's terminal queries and results are documented in [Apply More Filters in SQL](../Apply-More-Filters-in-SQL.md).
