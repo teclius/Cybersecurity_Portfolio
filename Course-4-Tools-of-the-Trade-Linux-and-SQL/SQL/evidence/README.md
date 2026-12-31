@@ -18,4 +18,4 @@ Both images are optimised crops from the screenshot supplied for this lab. The f
 
 ## Apply More Filters in SQL
 
-Upload the Google Skills completion screenshot as `apply-more-filters-in-sql-completed.webp`. It should show the activity title and **4/4** completion indicator. The lab's terminal queries and results are documented in [Apply More Filters in SQL](../Apply-More-Filters-in-SQL.md).
+**Completion evidence uploaded:** [View Google Skills screenshot](apply-more-filters-in-sql-completed.png). The image shows the Conclusion screen, **4/4** indicator, and successful completion message for the event-ID filtering task. The full lab transcript and queries are documented in [Apply More Filters in SQL](../Apply-More-Filters-in-SQL.md).
