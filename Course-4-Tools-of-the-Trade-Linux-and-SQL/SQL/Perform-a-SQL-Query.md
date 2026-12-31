@@ -168,6 +168,20 @@ These are initial triage signals, not conclusive findings. A security analyst sh
 
 - **Google Skills activity overview supplied:** `3/3` tasks complete.
 - **MariaDB output supplied:** includes 200-row login-attempt results and the final `ORDER BY login_date, login_time` query result.
-- **Completion screenshot:** upload as `evidence/perform-sql-query-completed.webp` when available.
+## Screenshot evidence
+
+The supplied Google Skills screenshot is preserved as two optimised views for readability:
+
+**MariaDB terminal output**
+
+![MariaDB output from the Perform a SQL Query lab](evidence/perform-sql-query-terminal.webp)
+
+[Open terminal screenshot](evidence/perform-sql-query-terminal.webp)
+
+**Google Skills completion confirmation**
+
+![Google Skills Perform a SQL Query activity showing 3/3 completion](evidence/perform-sql-query-completion.webp)
+
+[Open completion screenshot](evidence/perform-sql-query-completion.webp)
 
 This is an introductory database-query lab completed in a training environment, not a production security investigation.
