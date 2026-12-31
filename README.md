@@ -44,9 +44,15 @@ A completed Google Skills lab covering user creation, primary and supplementary 
 
 ### Course 4: Get Help in the Command Line
 
-A Google Skills practical lab covering Linux manual pages and command discovery with `whatis`, `man`, and `apropos`, alongside exploration of common utilities such as `head`, `rm`, `rmdir`, `useradd`, and `groupadd`.
+A completed Google Skills practical lab covering Linux manual pages and command discovery with `whatis`, `man`, and `apropos`, alongside exploration of common utilities such as `head`, `rm`, `rmdir`, `useradd`, and `groupadd`.
 
 [Open command-line help lab notes](Course-4-Tools-of-the-Trade-Linux-and-SQL/Linux/Get-Help-in-the-Command-Line.md)
+
+### Course 4: Perform a SQL Query
+
+A Google Skills practical lab using MariaDB and SQL `SELECT`, `FROM`, and `ORDER BY` statements to inspect employee device patch information and investigate login-attempt activity.
+
+[Open SQL query lab notes](Course-4-Tools-of-the-Trade-Linux-and-SQL/SQL/Perform-a-SQL-Query.md)
 
 ## Skills and Knowledge Documented
 
@@ -84,6 +90,10 @@ A Google Skills practical lab covering Linux manual pages and command discovery 
 - Reading command options and usage syntax from manual pages
 - Searching for commands by purpose
 - Using `head` to inspect the beginning of files and understanding `rm` versus `rmdir`
+- Retrieving database records with SQL `SELECT` and `FROM`
+- Selecting specific columns and retrieving all columns with `*`
+- Sorting login records with `ORDER BY` on one or multiple columns
+- Reviewing device patch dates and login-attempt locations, timestamps, and success status
 
 These are learning outcomes and foundational knowledge documented through coursework and practical labs. They should not be interpreted as proof of advanced proficiency or hands-on experience beyond the activities recorded.
 
@@ -103,11 +113,15 @@ Cybersecurity_Portfolio/
 │       ├── compliance-assessment.md
 │       └── recommendations.md
 └── Course-4-Tools-of-the-Trade-Linux-and-SQL/
-    └── Linux/
+    ├── Linux/
         ├── Manage-Files-with-Linux-Commands.md
         ├── Manage-Authorization.md
         ├── Manage-Users-with-Linux-Commands.md
         ├── Get-Help-in-the-Command-Line.md
+        └── evidence/
+            └── README.md
+    └── SQL/
+        ├── Perform-a-SQL-Query.md
         └── evidence/
             └── README.md
 ```
