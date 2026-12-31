@@ -19,3 +19,8 @@ Both images are optimised crops from the screenshot supplied for this lab. The f
 ## Apply More Filters in SQL
 
 **Completion evidence uploaded:** [View Google Skills screenshot](apply-more-filters-in-sql-completed.png). The image shows the Conclusion screen, **4/4** indicator, and successful completion message for the event-ID filtering task. The full lab transcript and queries are documented in [Apply More Filters in SQL](../Apply-More-Filters-in-SQL.md).
+
+
+## Filter with AND, OR, and NOT
+
+The SQL activity transcript and results are documented in [Filter with AND, OR, and NOT](../Filter-with-AND-OR-and-NOT.md). Upload the Google Skills completion screenshot as `filter-with-and-or-and-not-completed.webp`; it should show the activity title and **6/6** completion indicator.
