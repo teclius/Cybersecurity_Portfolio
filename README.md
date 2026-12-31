@@ -50,9 +50,15 @@ A completed Google Skills practical lab covering Linux manual pages and command 
 
 ### Course 4: Perform a SQL Query
 
-A Google Skills practical lab using MariaDB and SQL `SELECT`, `FROM`, and `ORDER BY` statements to inspect employee device patch information and investigate login-attempt activity.
+A completed Google Skills practical lab using MariaDB and SQL `SELECT`, `FROM`, and `ORDER BY` statements to inspect employee device patch information and investigate login-attempt activity.
 
 [Open SQL query lab notes](Course-4-Tools-of-the-Trade-Linux-and-SQL/SQL/Perform-a-SQL-Query.md)
+
+### Course 4: Filter a SQL Query
+
+A completed Google Skills practical lab using MariaDB `WHERE` filters and `LIKE` pattern matching to identify devices by operating system, employees by department, and staff associated with a particular office or building.
+
+[Open SQL filtering lab notes](Course-4-Tools-of-the-Trade-Linux-and-SQL/SQL/Filter-a-SQL-Query.md)
 
 ## Skills and Knowledge Documented
 
@@ -94,6 +100,9 @@ A Google Skills practical lab using MariaDB and SQL `SELECT`, `FROM`, and `ORDER
 - Selecting specific columns and retrieving all columns with `*`
 - Sorting login records with `ORDER BY` on one or multiple columns
 - Reviewing device patch dates and login-attempt locations, timestamps, and success status
+- Filtering machine inventories and employee records with `WHERE`
+- Matching exact values with `=` and text patterns with `LIKE` and `%`
+- Retrieving department- and office-specific employee records
 
 These are learning outcomes and foundational knowledge documented through coursework and practical labs. They should not be interpreted as proof of advanced proficiency or hands-on experience beyond the activities recorded.
 
@@ -122,6 +131,7 @@ Cybersecurity_Portfolio/
             └── README.md
     └── SQL/
         ├── Perform-a-SQL-Query.md
+        ├── Filter-a-SQL-Query.md
         └── evidence/
             └── README.md
 ```
