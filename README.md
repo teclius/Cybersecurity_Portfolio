@@ -60,6 +60,12 @@ A completed Google Skills practical lab using MariaDB `WHERE` filters and `LIKE`
 
 [Open SQL filtering lab notes](Course-4-Tools-of-the-Trade-Linux-and-SQL/SQL/Filter-a-SQL-Query.md)
 
+### Course 4: Apply More Filters in SQL
+
+A completed Google Skills practical lab using SQL comparison operators and `BETWEEN` to filter login-attempt records by date, time, and numeric event ID.
+
+[Open SQL date, time, and numeric filtering lab notes](Course-4-Tools-of-the-Trade-Linux-and-SQL/SQL/Apply-More-Filters-in-SQL.md)
+
 ## Skills and Knowledge Documented
 
 ### Course 1 — Foundations of Cybersecurity
@@ -103,6 +109,8 @@ A completed Google Skills practical lab using MariaDB `WHERE` filters and `LIKE`
 - Filtering machine inventories and employee records with `WHERE`
 - Matching exact values with `=` and text patterns with `LIKE` and `%`
 - Retrieving department- and office-specific employee records
+- Filtering login-attempt records by date, time, and numeric event ID
+- Using comparison operators (`>`, `>=`, `<`) and inclusive `BETWEEN` ranges
 
 These are learning outcomes and foundational knowledge documented through coursework and practical labs. They should not be interpreted as proof of advanced proficiency or hands-on experience beyond the activities recorded.
 
@@ -132,6 +140,7 @@ Cybersecurity_Portfolio/
     └── SQL/
         ├── Perform-a-SQL-Query.md
         ├── Filter-a-SQL-Query.md
+        ├── Apply-More-Filters-in-SQL.md
         └── evidence/
             └── README.md
 ```
