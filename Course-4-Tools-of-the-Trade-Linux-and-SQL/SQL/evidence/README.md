@@ -23,4 +23,4 @@ Both images are optimised crops from the screenshot supplied for this lab. The f
 
 ## Filter with AND, OR, and NOT
 
-The SQL activity transcript and results are documented in [Filter with AND, OR, and NOT](../Filter-with-AND-OR-and-NOT.md). Upload the Google Skills completion screenshot as `filter-with-and-or-and-not-completed.webp`; it should show the activity title and **6/6** completion indicator.
+The SQL activity transcript and results are documented in [Filter with AND, OR, and NOT](../Filter-with-AND-OR-and-NOT.md). The user supplied a [Google Drive link to the 6/6 completion screenshot](https://drive.google.com/file/d/1CoY9q-_y5TZRQmJ8Hgp448kD3PSX7bu5/view?usp=sharing). The screenshot remains externally hosted and has not been copied into this repository.
