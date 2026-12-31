@@ -66,6 +66,12 @@ A completed Google Skills practical lab using SQL comparison operators and `BETW
 
 [Open SQL date, time, and numeric filtering lab notes](Course-4-Tools-of-the-Trade-Linux-and-SQL/SQL/Apply-More-Filters-in-SQL.md)
 
+### Course 4: Filter with AND, OR, and NOT
+
+A completed Google Skills practical lab using SQL logical operators to investigate after-hours failed logins, review activity across specified dates, exclude Mexico-origin country values, and filter employees by department and office.
+
+[Open SQL logical-operator lab notes](Course-4-Tools-of-the-Trade-Linux-and-SQL/SQL/Filter-with-AND-OR-and-NOT.md)
+
 ## Skills and Knowledge Documented
 
 ### Course 1 — Foundations of Cybersecurity
@@ -111,6 +117,11 @@ A completed Google Skills practical lab using SQL comparison operators and `BETW
 - Retrieving department- and office-specific employee records
 - Filtering login-attempt records by date, time, and numeric event ID
 - Using comparison operators (`>`, `>=`, `<`) and inclusive `BETWEEN` ranges
+- Combining SQL conditions with `AND`, `OR`, and `NOT`
+- Filtering login attempts by time, date, and country pattern
+- Using `LIKE` with wildcards to match office names and country values
+- Filtering employee records by department and office location
+- Applying Boolean logic to focus security investigations and operational updates
 
 These are learning outcomes and foundational knowledge documented through coursework and practical labs. They should not be interpreted as proof of advanced proficiency or hands-on experience beyond the activities recorded.
 
@@ -141,6 +152,7 @@ Cybersecurity_Portfolio/
         ├── Perform-a-SQL-Query.md
         ├── Filter-a-SQL-Query.md
         ├── Apply-More-Filters-in-SQL.md
+        ├── Filter-with-AND-OR-and-NOT.md
         └── evidence/
             └── README.md
 ```
