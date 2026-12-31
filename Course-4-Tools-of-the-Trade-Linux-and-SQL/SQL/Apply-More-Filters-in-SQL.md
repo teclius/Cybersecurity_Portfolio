@@ -169,6 +169,12 @@ The queries do not independently establish that a login is suspicious or that an
 
 - The supplied Google Skills activity overview shows **4/4** tasks complete and the **Conclusion** screen.
 - The supplied MariaDB transcript shows the date, time, and event-ID filters and their returned row counts.
-- A Google Skills completion screenshot should be added to `evidence/apply-more-filters-in-sql-completed.webp` when supplied.
+## Screenshot evidence
+
+![Google Skills Apply More Filters in SQL completion evidence showing 4/4 and the final task confirmation](evidence/apply-more-filters-in-sql-completed.png)
+
+[Open the completion screenshot](evidence/apply-more-filters-in-sql-completed.png).
+
+The supplied screenshot crop shows the Conclusion screen, the **4/4** completion indicator, and successful completion of the event-ID filtering task.
 
 This is an introductory training exercise using a sample organisation database, not a production security investigation.
